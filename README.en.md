@@ -6,7 +6,7 @@ A reusable agent skill for improving prompts, context use, tool calls, delegatio
 
 ![Cinematic dark-indigo key visual with three floating translucent 3D workflow panes linked by a luminous cobalt trail and cyan light nodes](assets/promo-image.png)
 
-[Evidence scorecard](SCORECARD.md) · [Release notes](RELEASE_NOTES.md) · [63-second product explainer (MP4)](assets/promo-video.mp4) · [Korean subtitles (SRT)](assets/promo-video.ko.srt) · [Korean narration script](PROMO_VIDEO_SCRIPT.ko.md) · [Promotional copy](PROMO_COPY.md)
+[Evidence scorecard](SCORECARD.md) · [Release notes](RELEASE_NOTES.md) · [29-second product promo video (MP4)](assets/promo-video.mp4) · [Korean subtitles (SRT)](assets/promo-video.ko.srt) · [Korean narration script](PROMO_VIDEO_SCRIPT.ko.md) · [Promotional copy](PROMO_COPY.md)
 [Five-page Korean guide (PDF)](assets/uaie-v13-guide.ko.pdf) · [Cover](assets/cover.ko.png) · [Skill overview](assets/skill-explainer.ko.png) · [Module map](assets/module-map.ko.png) · [Operating principles](assets/operating-principles.ko.png) · [Scorecard](assets/scorecard-infographic.ko.png)
 
 ## What changed in v13

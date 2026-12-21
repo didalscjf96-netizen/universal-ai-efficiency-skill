@@ -6,7 +6,7 @@
 
 ![짙은 남색 공간에서 세 개의 반투명 3D 워크플로 패널을 코발트 광선과 빛나는 시안색 노드로 연결한 시네마틱 키비주얼](assets/promo-image.png)
 
-[공개 성적표](SCORECARD.md) · [릴리스 노트](RELEASE_NOTES.md) · [1분 3초 제품 설명 영상 (MP4)](assets/promo-video.mp4) · [영상 자막 (SRT)](assets/promo-video.ko.srt) · [내레이션 원고](PROMO_VIDEO_SCRIPT.ko.md) · [홍보 문구](PROMO_COPY.md)
+[공개 성적표](SCORECARD.md) · [릴리스 노트](RELEASE_NOTES.md) · [29초 제품 홍보 영상 (MP4)](assets/promo-video.mp4) · [영상 자막 (SRT)](assets/promo-video.ko.srt) · [내레이션 원고](PROMO_VIDEO_SCRIPT.ko.md) · [홍보 문구](PROMO_COPY.md)
 [5장 PDF 가이드](assets/uaie-v13-guide.ko.pdf) · [표지](assets/cover.ko.png) · [스킬 설명](assets/skill-explainer.ko.png) · [상황별 모듈 지도](assets/module-map.ko.png) · [실행 원칙](assets/operating-principles.ko.png) · [성적표](assets/scorecard-infographic.ko.png)
 
 ## v13 변경
