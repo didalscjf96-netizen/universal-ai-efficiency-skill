@@ -1,0 +1,78 @@
+{
+  "skill_name": "universal-ai-efficiency",
+  "release": "v13",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 꼬마봇",
+  "package_file": "universal-ai-efficiency-v13.skill",
+  "package_sha256": "3e4c3a94b87f91bd7b2e82379f45554dee15db01a20cc39e8f49a8c11e3716a2",
+  "package_size_bytes": 15529,
+  "archive_member_count": 12,
+  "archive_members": [
+    {
+      "path": "SKILL.md",
+      "size_bytes": 1365,
+      "sha256": "ac2cf3b8dd0b3690d5d882fb81971ec7d8dac7064d67f2d547853cb0fc93299e"
+    },
+    {
+      "path": "references/assurance-controls.md",
+      "size_bytes": 4799,
+      "sha256": "97b5e6cb86328a13b732ebc7139c1c1297614d199536cec341d4662090e18375"
+    },
+    {
+      "path": "references/async-batch.md",
+      "size_bytes": 1285,
+      "sha256": "aab35df06d4275b54920db21a3533332751c91840421e20ae57a104467f3399c"
+    },
+    {
+      "path": "references/context-retrieval.md",
+      "size_bytes": 960,
+      "sha256": "a73dfe78f4303a6acae5b54ca6ebea23e04a022be658eeb27888a16fe5371373"
+    },
+    {
+      "path": "references/delegation.md",
+      "size_bytes": 818,
+      "sha256": "7f4c0ed22526e91e2a9ed2767c6114418ec363b72bf45301f7039cb52b02abdf"
+    },
+    {
+      "path": "references/measurement.md",
+      "size_bytes": 7890,
+      "sha256": "10cfc67a2dd0d7a4c6a536ac4115a8ff448fea27dbe310435f60207fb941dd61"
+    },
+    {
+      "path": "references/optimization-playbook.md",
+      "size_bytes": 3857,
+      "sha256": "0db231fada14997fe4e09ee232f91ae9504ab303c61a1049eeff4196195943ff"
+    },
+    {
+      "path": "references/parallel-ownership.md",
+      "size_bytes": 783,
+      "sha256": "921ac14f81efa6843acec5fdbd6cdf5d7bd955e0517776b26a964ab2d264053b"
+    },
+    {
+      "path": "references/prompt-compact.md",
+      "size_bytes": 276,
+      "sha256": "7e61ea552db7afa202db5e8bb1568ace1e5bd683fb2add1b2480c8788d4de385"
+    },
+    {
+      "path": "references/prompt-contracts.md",
+      "size_bytes": 2873,
+      "sha256": "37d24e72f4b78fb5c8519969172b351a536ab9bf6e7fd61c68e158f48c83f168"
+    },
+    {
+      "path": "references/request-sharing.md",
+      "size_bytes": 1007,
+      "sha256": "1d7e4c19cc3b866e371bfcd55a07cb9f4f040a2c25842debd7569e9cb2eb371d"
+    },
+    {
+      "path": "references/runtime-efficiency.md",
+      "size_bytes": 2056,
+      "sha256": "6130906c3c0e44fea29504031e85d96e6ff1b9f553253b1c0268d94313b5d1d1"
+    }
+  ],
+  "measurement_static_token_count": {
+    "encoding": "cl100k_base",
+    "tokens": 3128,
+    "scope": "static text of references/measurement.md; not runtime model usage"
+  },
+  "live_round9_model_or_cost_evaluation": "not performed; Round 9 document is a pre-run protocol only"
+}

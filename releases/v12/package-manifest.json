@@ -1,0 +1,92 @@
+{
+  "name": "universal-ai-efficiency",
+  "version": "v12",
+  "package_file": "universal-ai-efficiency-v12.skill",
+  "package_bytes": 26750,
+  "package_sha256": "23f31ed70eb68933528fa2ba5eb51a0e5e1e19de3db5a1848fdab615b3e42cbc",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 꼬마봇",
+  "format": "ZIP_STORED .skill archive; root contains SKILL.md and references/",
+  "archive_members": [
+    "references/",
+    "SKILL.md",
+    "references/assurance-controls.md",
+    "references/async-batch.md",
+    "references/context-retrieval.md",
+    "references/delegation.md",
+    "references/measurement.md",
+    "references/optimization-playbook.md",
+    "references/parallel-ownership.md",
+    "references/prompt-compact.md",
+    "references/prompt-contracts.md",
+    "references/request-sharing.md",
+    "references/runtime-efficiency.md"
+  ],
+  "files": [
+    {
+      "path": "SKILL.md",
+      "bytes": 1352,
+      "sha256": "73e4317887f504aca3242dd99176a7f20dd57cea28f8632c94d2994273ec7d58"
+    },
+    {
+      "path": "references/assurance-controls.md",
+      "bytes": 4799,
+      "sha256": "97b5e6cb86328a13b732ebc7139c1c1297614d199536cec341d4662090e18375"
+    },
+    {
+      "path": "references/async-batch.md",
+      "bytes": 1285,
+      "sha256": "aab35df06d4275b54920db21a3533332751c91840421e20ae57a104467f3399c"
+    },
+    {
+      "path": "references/context-retrieval.md",
+      "bytes": 960,
+      "sha256": "a73dfe78f4303a6acae5b54ca6ebea23e04a022be658eeb27888a16fe5371373"
+    },
+    {
+      "path": "references/delegation.md",
+      "bytes": 818,
+      "sha256": "7f4c0ed22526e91e2a9ed2767c6114418ec363b72bf45301f7039cb52b02abdf"
+    },
+    {
+      "path": "references/measurement.md",
+      "bytes": 4990,
+      "sha256": "9b0d6d925991d88cceaff8cf186bb5a49f16010d43bf6c01406df9a7d837240d"
+    },
+    {
+      "path": "references/optimization-playbook.md",
+      "bytes": 3857,
+      "sha256": "0db231fada14997fe4e09ee232f91ae9504ab303c61a1049eeff4196195943ff"
+    },
+    {
+      "path": "references/parallel-ownership.md",
+      "bytes": 783,
+      "sha256": "921ac14f81efa6843acec5fdbd6cdf5d7bd955e0517776b26a964ab2d264053b"
+    },
+    {
+      "path": "references/prompt-compact.md",
+      "bytes": 276,
+      "sha256": "7e61ea552db7afa202db5e8bb1568ace1e5bd683fb2add1b2480c8788d4de385"
+    },
+    {
+      "path": "references/prompt-contracts.md",
+      "bytes": 2873,
+      "sha256": "37d24e72f4b78fb5c8519969172b351a536ab9bf6e7fd61c68e158f48c83f168"
+    },
+    {
+      "path": "references/request-sharing.md",
+      "bytes": 1007,
+      "sha256": "1d7e4c19cc3b866e371bfcd55a07cb9f4f040a2c25842debd7569e9cb2eb371d"
+    },
+    {
+      "path": "references/runtime-efficiency.md",
+      "bytes": 2056,
+      "sha256": "6130906c3c0e44fea29504031e85d96e6ff1b9f553253b1c0268d94313b5d1d1"
+    }
+  ],
+  "source_links_checked": 14,
+  "broken_local_links": [],
+  "archive_integrity_test": "passed",
+  "all_members_match_current_source": true,
+  "tested_v12_bundles_match_lock": true
+}
